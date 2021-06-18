@@ -14,4 +14,5 @@ does not change the contents of the video frame
 ## report issue 
 
 1. go to issues tab on the git hub page using the navigation buttons 
-2.
+2.on the to right click add issue
+3. fill out completely 
