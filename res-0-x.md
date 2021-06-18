@@ -1,7 +1,7 @@
 ## how to play 
 
-simple rules 
-take turns 
+simple rules <br>
+take turns <br>
 if you get three in a row in any direction you win
 the page will alert you then promptly be re-set
 
