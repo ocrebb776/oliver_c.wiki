@@ -1,8 +1,8 @@
-# Welcome to the oliver_c wiki!
+# Welcome to the Oliver_c wiki!
 
 ## this is this wiki for my open sourced site 
 
 
-navagate to spepearte sections using the side navigation pannel
+navigate to separate sections using the side navigation panel
 
 
